@@ -29,4 +29,4 @@ for i in range(10000):
     total += play_round(10, 11)
 
 print(total / 10000)
-#trader gains around +0.50 in 10k rounds. favors trader
+#trader loses around -0.50 in 10k rounds. favors bot
